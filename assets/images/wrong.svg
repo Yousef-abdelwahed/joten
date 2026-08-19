@@ -1,0 +1,15 @@
+<svg width="26" height="26" viewBox="0 0 26 26" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="Mask group">
+<mask id="mask0_1_16925" style="mask-type:luminance" maskUnits="userSpaceOnUse" x="0" y="0" width="26" height="26">
+<g id="Group">
+<g id="Group_2">
+<path id="Vector" d="M13 25C19.6276 25 25 19.6276 25 13C25 6.3724 19.6276 1 13 1C6.3724 1 1 6.3724 1 13C1 19.6276 6.3724 25 13 25Z" fill="white" stroke="white" stroke-width="1.5" stroke-linejoin="round"/>
+<path id="Vector_2" d="M16.3985 9.60547L9.61011 16.3939M9.61011 9.60547L16.3985 16.3939" stroke="black" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+</g>
+</mask>
+<g mask="url(#mask0_1_16925)">
+<path id="Vector_3" d="M-1.40259 -1.39941H27.3974V27.4006H-1.40259V-1.39941Z" fill="#808080"/>
+</g>
+</g>
+</svg>

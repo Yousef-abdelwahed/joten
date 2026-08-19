@@ -1,0 +1,49 @@
+{
+  "name": "nuxt-app",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": "^20.19.0 || >=22.12.0"
+  },
+  "scripts": {
+    "build": "nuxt build",
+    "dev": "nuxt dev",
+    "generate": "nuxt generate",
+    "preview": "nuxt preview",
+    "sync:bootstrap": "node -e \"const fs=require('fs');const path=require('path');const dest='public/vendor/bootstrap';fs.mkdirSync(dest,{recursive:true});for (const f of ['bootstrap.min.css','bootstrap.rtl.min.css']) fs.copyFileSync(path.join('node_modules/bootstrap/dist/css',f),path.join(dest,f));\"",
+    "postinstall": "npm run sync:bootstrap && nuxt prepare"
+  },
+  "devDependencies": {
+    "@fortawesome/fontawesome-svg-core": "^6.7.2",
+    "@fortawesome/free-solid-svg-icons": "^6.7.2",
+    "@fortawesome/vue-fontawesome": "^3.3.0",
+    "@stefanobartoletti/nuxt-social-share": "^1.2.3",
+    "@types/bootstrap": "^5.2.11",
+    "nuxt": "^3.21.8",
+    "nuxt-aos": "^1.2.6",
+    "nuxt-primevue": "^0.2.2",
+    "vue": "^3.5.39",
+    "vue-i18n": "^9.14.5",
+    "vue-router": "^4.6.4"
+  },
+  "dependencies": {
+    "@fawmi/vue-google-maps": "^0.9.79",
+    "@pinia/nuxt": "^0.11.3",
+    "axios": "^1.18.1",
+    "bootstrap": "^5.3.8",
+    "firebase": "^12.16.0",
+    "isomorphic-dompurify": "^3.18.0",
+    "page-flip": "^2.0.7",
+    "pdfjs-dist": "^6.2.108",
+    "pinia": "^3.0.4",
+    "pinia-plugin-persistedstate": "^4.7.1",
+    "primevue": "^3.53.1",
+    "sass": "^1.101.0",
+    "socket.io-client": "^4.8.3",
+    "vee-validate": "^4.15.1",
+    "vue-flatpickr-component": "^11.0.5",
+    "vue-google-maps-ui": "^1.0.0",
+    "vue3-otp-input": "^0.5.40",
+    "yup": "^1.7.1"
+  }
+}

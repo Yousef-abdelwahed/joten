@@ -1,0 +1,143 @@
+
+@import 'variables';
+*{
+    border: 0;
+    outline: 0;
+	box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+  transform: none !important;
+
+  &[dir="ltr"],
+  &.dir-ltr {
+    direction: ltr;
+    transform: none !important;
+  }
+
+  &[dir="rtl"],
+  &.dir-rtl {
+    direction: rtl;
+    transform: none !important;
+  }
+}
+ 
+body {
+    font-family: $font-normal;
+    overflow-x: hidden;
+    transform: none !important;
+    #{$ltr} &,
+    html[dir="ltr"] & {
+        direction: ltr;
+        text-align: left;
+      }
+      #{$rtl} &,
+      html[dir="rtl"] & {
+          direction: rtl; 
+          text-align: right;
+      }
+    &#{$theme-light} {
+        background-color: $white;
+        color: $dark-color;
+    }
+    &#{$theme-dark} {
+        color: $white;
+        background-color: $dark-theme;
+    }
+}
+
+input[type="number"]::-webkit-inner-spin-button,
+input[type="number"]::-webkit-outer-spin-button {
+  -webkit-appearance: none;
+}
+
+input[type=search] {
+  #{$ltr} & {
+    text-align: start;
+  }
+  #{$rtl} & {
+    text-align: start;
+  }
+}
+
+
+p {
+//   color: #a9a9a9;
+  margin: 0;
+  font-size: 1em;
+}
+input:focus::placeholder
+{
+    color: transparent;
+    #{$ltr} & {
+        transform: translateX(-100%);
+    }
+    #{$rtl} & {
+        transform: translateX(100%);
+    }
+}
+*::placeholder
+{
+    color: #444;
+    transition: all .5s ease-in-out
+}
+form
+{
+    padding: 0;
+    margin: 0 auto;
+    #{$ltr} & {
+        text-align: left;
+      }
+      #{$rtl} & {
+          text-align: right;
+      }
+	width: 100%;
+}
+
+a {
+    text-decoration: none !important; 
+}
+.owl-carousel 
+{
+    touch-action: manipulation; 
+}
+
+ul {
+  padding: 0;
+  list-style: none;
+  margin: 0; 
+}
+button,
+input[type="submit"]
+{
+    cursor: pointer;
+}
+button,
+a {
+  -webkit-transition: all 0.5s ease;
+  -moz-transition: all 0.5s ease;
+  -o-transition: all 0.5s ease;
+  transition: all 0.5s ease;
+}
+select:focus,
+button:focus,
+input:focus
+{
+    outline: 0;
+}
+/* owl carousel*/
+
+.owl-carousel .owl-stage, .owl-carousel.owl-drag .owl-item{
+    -ms-touch-action: auto;
+        touch-action: auto;
+}
+/* owl carousel*/
+
+@media(min-width: $screen-xxl) {
+    .container {
+        max-width: 1418px;
+
+    }
+}
+
